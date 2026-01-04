@@ -1,2 +1,13 @@
 **Home**
+
 * [Get Started](https://github.com/RExDlol/sorenSTD/wiki/Get-Started)
+* [How to Contribute](https://github.com/RExDlol/sorenSTD/wiki/How-to-Contribute)
+
+**Architeture and Concepts**
+
+* [Library Architeture](https://github.com/RExDlol/sorenSTD/wiki/Library-Architeture)
+
+**Modules**
+* [Scene](https://github.com/RExDlol/sorenSTD/wiki/Scene-Module)
+
+
