@@ -9,5 +9,7 @@
 
 **Modules**
 * [Scene](https://github.com/RExDlol/sorenSTD/wiki/Scene-Module)
+* [Camera](https://github.com/RExDlol/sorenSTD/wiki/Camera-Module)
+  * [Camera Parameters](https://github.com/RExDlol/sorenSTD/wiki/Camera-Parameters)
 
 
