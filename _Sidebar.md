@@ -15,7 +15,8 @@
 * [Visual](https://github.com/RExDlol/sorenSTD/wiki/Visual-Module(s))
   * [PostProcessing](https://github.com/RExDlol/sorenSTD/wiki/PostProcessing)
   * [Effects](https://github.com/RExDlol/sorenSTD/wiki/Effects)
-**Cool Info**
+
+**Cool Info for beginners or not**
 * [Chaining With PostProcessing](https://github.com/RExDlol/sorenSTD/wiki/Chaining-in-PostProcessing)
 
 
