@@ -15,3 +15,10 @@ _CRT Effect applied to the screen_ (the screen was stretched by github)
 The [Effects](https://github.com/RExDlol/sorenSTD/wiki/Effects) is applied to a sprite or object, at is own.
 <img width="963" height="529" alt="image" src="https://github.com/user-attachments/assets/63a79cf1-7ffb-479f-9ac5-4e32afc3ec99" />
 _"No Switches" object applied to GrayScale Effect_
+
+***
+
+## Presets
+This Library comes with presets so you can use them in your project. All of the shaders start with __shader.
+
+### **The default PostProcessing shaders ends with "_pp" and all of the Effect shaders end with "_e"**!
