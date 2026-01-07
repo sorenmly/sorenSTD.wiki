@@ -3,6 +3,16 @@ This Library comes with cool shaders by default! All of them starting with __sha
 
 ## Example
 ```python
-/* this automatically draws a shader to the application surface! */
+/* this automatically draws a shader to the application surface! (yes, object chaining!!!)*/
+PostProcessing.add("my_shader", __shader_bayer_dithering_4x4_game_color_pp)
+    .set_param("u_quantize", 4.0)
+    .set_param("u_factor", 1.0);
+```
+
+## Functions
+**add**
+```python
 PostProcessing.add(<identifier>, <shader>);
 ```
+Renders a shader in the application surface!
+1. **identifier**: How it'll be named for further parameter setting. You can set parameters with chaining too, like in the example. _[1](https://github.com/RExDlol/sorenSTD/wiki/Chaining-in-PostProcessing)_
