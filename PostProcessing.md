@@ -15,4 +15,4 @@ PostProcessing.add("my_shader", __shader_bayer_dithering_4x4_game_color_pp)
 PostProcessing.add(<identifier>, <shader>);
 ```
 Renders a shader in the application surface!
-1. **identifier**: How it'll be named for further parameter setting. You can set parameters with chaining too, like in the example. _[1](https://github.com/RExDlol/sorenSTD/wiki/Chaining-in-PostProcessing)_
+1. **identifier**: How it'll be named for further parameter setting. You can set parameters with chaining too, like in the example. _[Click here if you didn't understood!](https://github.com/RExDlol/sorenSTD/wiki/Chaining-in-PostProcessing)_
