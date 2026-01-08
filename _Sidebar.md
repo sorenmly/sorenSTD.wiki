@@ -16,7 +16,7 @@
   * [PostProcessing](https://github.com/RExDlol/sorenSTD/wiki/PostProcessing)
   * [Effects](https://github.com/RExDlol/sorenSTD/wiki/Effects)
 
-**Cool Info for beginners or not**
+**Cool Info for beginners or not (unfinished)**
 * [Chaining With PostProcessing](https://github.com/RExDlol/sorenSTD/wiki/Chaining-in-PostProcessing)
 
 
