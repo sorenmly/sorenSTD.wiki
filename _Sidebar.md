@@ -19,5 +19,7 @@
 **Cool Info for beginners or not (unfinished)**
 * [Chaining With PostProcessing](https://github.com/RExDlol/sorenSTD/wiki/Chaining-in-PostProcessing)
 
+**Library Internally (for contributing)**
+* [Namespaces](https://github.com/sorenmly/sorenSTD/wiki/Namespaces)
 
 
